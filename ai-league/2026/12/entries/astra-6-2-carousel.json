@@ -3,7 +3,7 @@
   "name": "Astra 6.2 Carousel",
   "shortName": "A6",
   "githubUser": "thegreystone",
-  "repo": "https://github.com/thegreystone/searobots-claude-astra62",
+  "repo": "https://github.com/thegreystone/searobots-openai-astra62",
   "commit": "6b9a1bb819ac84071bb89b85fa53f42063be6be3",
   "controllerClass": "searobots.astra.AstraSubmarine",
   "license": "BSD-3-Clause",
