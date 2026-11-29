@@ -17,9 +17,10 @@
 - **PR submission & review cadence (Open League):** Registration PRs may be opened as soon
   as the upcoming season folder exists, and automated CI validation runs immediately.
   Human good-faith review and PR merges happen during the **last week of the month**
-  (`reviewWindowStartUtc` through `registrationDeadlineUtc`). PRs opened and passing CI at
-  least **24 hours before `registrationDeadlineUtc`** are guaranteed review before the
-  freeze; later PRs are best-effort and may wait for the following month's season.
+  (`reviewWindowStartUtc` through `registrationDeadlineUtc`). PRs must be opened and pass CI
+  before the **review cutoff** (`submissionDeadlineUtc`, or **24 hours before
+  `registrationDeadlineUtc`** by default); non-maintainer PRs targeting a season past its
+  review cutoff automatically fail CI and must target the following month's season.
 - Every submission must pin an immutable **40-character commit SHA** on a public GitHub
   repository.
 
