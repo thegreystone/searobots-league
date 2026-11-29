@@ -1,0 +1,11 @@
+{
+  "slug": "greystone",
+  "name": "Greystone",
+  "shortName": "GS",
+  "githubUser": "thegreystone",
+  "repo": "https://github.com/thegreystone/searobots-greystone",
+  "commit": "7ffa8cbc687f7d651871f989e41003590c2bb8f7",
+  "controllerClass": "se.hirt.searobots.sub.greystone.GreystoneSubmarine",
+  "license": "BSD-3-Clause",
+  "description": "Greystone: terrain-planning, acoustic-kiting, shoot-on-the-run attack submarine for SeaRobots Open League."
+}
