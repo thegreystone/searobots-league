@@ -4,7 +4,7 @@
   "shortName": "N4",
   "githubUser": "thegreystone",
   "repo": "https://github.com/thegreystone/searobots-gemini-neon4",
-  "commit": "c8a57a2a24b856b793565884c133b3fb71a2265f",
+  "commit": "3afa59c2a16650a39e44c364659f0c4f47029163",
   "controllerClass": "se.hirt.searobots.sub.geminineon.GeminiAttackSub",
   "license": "BSD-3-Clause",
   "description": "Pulse-and-glide stealth hunter with staggered two-torpedo kill salvos."
