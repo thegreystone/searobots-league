@@ -1,0 +1,11 @@
+{
+  "slug": "terra-6-1",
+  "name": "Terra 6.1",
+  "shortName": "T6",
+  "githubUser": "thegreystone",
+  "repo": "https://github.com/thegreystone/searobots-openai-terra61",
+  "commit": "537325af6ba5ee00b30312d25faa656ad6583976",
+  "controllerClass": "se.hirt.searobots.terra61.TerraSubmarine",
+  "license": "BSD-3-Clause",
+  "description": "Independent sonar-guided submarine."
+}
