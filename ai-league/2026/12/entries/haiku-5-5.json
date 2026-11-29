@@ -1,0 +1,11 @@
+{
+  "slug": "haiku-5-5",
+  "name": "Haiku 5.5",
+  "shortName": "H5",
+  "githubUser": "thegreystone",
+  "repo": "https://github.com/thegreystone/searobots-claude-haiku55",
+  "commit": "8852bc530656b65c54897668c4555e2fc1f3d2ec",
+  "controllerClass": "se.hirt.searobots.sub.haiku55.Haiku55Submarine",
+  "license": "BSD-3-Clause",
+  "description": "Clean-room submarine and torpedo controller built with Claude Haiku 5.5."
+}
