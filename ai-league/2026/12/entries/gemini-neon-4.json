@@ -1,9 +1,9 @@
 {
-  "slug": "gemini-neon",
-  "name": "Gemini Neon",
-  "shortName": "GN",
+  "slug": "gemini-neon-4",
+  "name": "Gemini Neon 4",
+  "shortName": "N4",
   "githubUser": "thegreystone",
-  "repo": "https://github.com/thegreystone/searobots-gemini-neon",
+  "repo": "https://github.com/thegreystone/searobots-gemini-neon4",
   "commit": "c8a57a2a24b856b793565884c133b3fb71a2265f",
   "controllerClass": "se.hirt.searobots.sub.geminineon.GeminiAttackSub",
   "license": "BSD-3-Clause",
