@@ -1,0 +1,11 @@
+{
+  "slug": "sonnet-5-5",
+  "name": "Sonnet 5.5",
+  "shortName": "S5",
+  "githubUser": "thegreystone",
+  "repo": "https://github.com/thegreystone/searobots-claude-sonnet55",
+  "commit": "4a2ce904d771780abc613725e0ccd27c45fbe554",
+  "controllerClass": "se.hirt.searobots.sub.sonnet55.SonnetSubmarine",
+  "license": "BSD-3-Clause",
+  "description": "Clean-room Sonnet 5.5 submarine with torpedo controller."
+}
