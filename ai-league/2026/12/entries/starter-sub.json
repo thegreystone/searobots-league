@@ -4,7 +4,7 @@
   "shortName": "ST",
   "githubUser": "thegreystone",
   "repo": "https://github.com/thegreystone/searobots-template",
-  "commit": "a7c82a624f50ee47cbc09d3d89aa9b0564b88faa",
+  "commit": "f3d7a7253ce3b60f8311d283caa905b0d9b31ab0",
   "controllerClass": "com.example.mysub.StarterSubmarine",
   "license": "BSD-3-Clause",
   "description": "Simple, readable baseline submarine from searobots-template."
