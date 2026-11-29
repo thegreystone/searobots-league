@@ -1,0 +1,11 @@
+{
+  "slug": "gemini-argon-4",
+  "name": "Gemini Argon 4",
+  "shortName": "A4",
+  "githubUser": "thegreystone",
+  "repo": "https://github.com/thegreystone/searobots-gemini-argon4",
+  "commit": "eb5e521450896dddaf7ba889298064aa029eff42",
+  "controllerClass": "se.hirt.searobots.sub.geminiargon4.GeminiArgon4Submarine",
+  "license": "BSD-3-Clause",
+  "description": "Clean-room Gemini Argon 4 autonomous submarine and torpedo controller."
+}
