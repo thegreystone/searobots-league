@@ -1,0 +1,11 @@
+{
+  "slug": "suberb",
+  "name": "Suberb",
+  "shortName": "SB",
+  "githubUser": "Himynameisal-exe",
+  "repo": "https://github.com/Himynameisal-exe/searobots-sub",
+  "commit": "9235c5e3ef366344f02398fd6ee33f491816cc59",
+  "controllerClass": "io.github.himynameisalexe.suberb.Suberb",
+  "license": "BSD-3-Clause",
+  "description": "Passive-tracking hunter that counter-fires on incoming torpedoes, leads its shots and steers clear of terrain with a look-ahead guard."
+}
