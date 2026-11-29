@@ -1,0 +1,11 @@
+{
+  "slug": "gemini-hydrogen-4",
+  "name": "Gemini Hydrogen 4",
+  "shortName": "H4",
+  "githubUser": "thegreystone",
+  "repo": "https://github.com/thegreystone/searobots-gemini-hydrogen4",
+  "commit": "2843c9d516f39ebbbac5ea73fca4722825d6ad10",
+  "controllerClass": "se.hirt.searobots.sub.hydrogen4.Hydrogen4Submarine",
+  "license": "BSD-3-Clause",
+  "description": "Sprint-drift stealth hunter with thermocline masking, bearing-only + active TMA fusion, 3D Kalman APN torpedoes, and 2-phase reef-aware evasion."
+}
