@@ -1,10 +1,10 @@
 {
-  "slug": "gemini-carbon",
-  "name": "Gemini Carbon",
-  "shortName": "GC",
+  "slug": "gemini-carbon-4",
+  "name": "Gemini Carbon 4",
+  "shortName": "C4",
   "githubUser": "thegreystone",
   "repo": "https://github.com/thegreystone/searobots-gemini-carbon4",
-  "commit": "1ab29f45d56362064f14a7998ca97ebad761236a",
+  "commit": "64661b6c3b33e2c41716eea8b0a4016a4f02da81",
   "controllerClass": "se.hirt.searobots.sub.geminicarbon.GeminiCarbonSubmarine",
   "license": "BSD-3-Clause",
   "description": "4-state EKF fire control, low-drag 23 m/s 3D Alpha-Beta torpedo guidance, curved turn-arc safety shield, and anchored 3D scissors evasion."
