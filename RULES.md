@@ -58,20 +58,30 @@ All entries undergo an automated AI review and human approval check for good-fai
   entries). Every entrant is assigned a draw number by a reproducible random shuffle.
   Returning finalists take part in the same draw. The first `B - N` randomly drawn numbers
   receive Round 1 byes, distributed across the bracket's wings.
-- **Fair seeds:** After registration freezes, the tournament `masterSeed` is derived from
-  the frozen entries commit SHA combined with a public verifiable randomness beacon pulse.
-  Individual matchup and game seeds are deterministically derived from `masterSeed` and
-  recorded alongside the published results so any match can be independently replayed and
-  verified.
+- **Fair draw & per-round randomness seeds:**
+  - **Draw seed:** After registration freezes, the tournament draw `masterSeed` is derived
+    from the frozen entries commit SHA combined with a public verifiable **drand quicknet**
+    randomness beacon pulse right after `tournamentStartUtc` (Open League uses pulse `R`;
+    AI League uses pulse `R + 1`). This deterministically shuffles the bracket and byes.
+  - **Independent per-round seeds:** Each knockout round derives its own fresh `roundSeed`
+    from `masterSeed`, the round index, and a **new drand beacon pulse emitted shortly before
+    that round begins**, so no one can take the draw seed and simulate later rounds in
+    advance. Each round's `roundSeed` and verifiable `roundSeedProof` are published alongside
+    that round's final match so every matchup and game can be independently replayed and
+    verified.
 - **Draw announcement:** Record and publish every opening matchup, bye, and future bracket slot
   before running tournament combat. The immutable draw also records the pinned entries,
   match settings, engine version, and seed proof. Later rounds advance the winners along
   this bracket without redrawing opponents.
-- **Viewing periods:** Wait **48 hours after the draw is published before Round 1**. After
-  each round, publish its results, winning Showreels, and replay bundles, then wait at least
-  another **48 hours** before running the next round, including the Final. The interval is
-  recorded as `roundIntervalHours` in `season.json`; a delayed match or publication shifts
-  the next round later. The website shows upcoming pairings and the earliest next start time.
+- **Viewing periods & EU/US primetime hourly drops:** Wait at least **48 hours**
+  (`roundIntervalHours`) after the draw is published before Round 1, and at least **48 hours**
+  after each round completes before the next round (including the Final), snapped to **EU/US
+  primetime (`18:00 UTC` / `19:00 CET` / `13:00 EST`, configured via `matchStartHourUtc`)**.
+  Matches within a round are pre-computed privately shortly before the round opens and then
+  revealed automatically **one match per hour** (`matchIntervalMinutes: 60`, e.g. `18:00`,
+  `19:00`, `20:00`, `21:00 UTC`), complete with Showreels, replay bundles, and live countdown
+  timers in every scheduled bracket slot. A delayed match or publication shifts later rounds
+  forward.
 - **Frozen entries:** The same recorded commits and match settings apply to every round;
   participants cannot replace a submarine between rounds. Completed matchups are checkpointed
   so interrupted runs resume without repeating them.

@@ -9,6 +9,8 @@
   "registrationDeadlineUtc": "2026-12-31T23:59:59Z",
   "tournamentStartUtc": "2027-01-01T00:05:00Z",
   "roundIntervalHours": 48,
+  "matchStartHourUtc": 18,
+  "matchIntervalMinutes": 60,
   "bestOf": 17,
   "maxSuddenDeath": 6,
   "masterSeed": null,
